@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>رواق · Ruwaq</title>
+  <meta name="description" content="رواق: مكتبتك السينمائية على جهازك. سيرفر وسائط يرتب أفلامك ومسلسلاتك ويجلب ما تطلبه تلقائياً، وتشاهده من أي جهاز.">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0d0d0d">
+  <link rel="icon" href="assets/favicon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="#">
+      <img src="assets/icon-192.png" alt="" width="28" height="28">
+      <span data-ar="رواق" data-en="Ruwaq">رواق</span>
+    </a>
+    <nav>
+      <a href="#how" data-ar="كيف يعمل" data-en="How it works">كيف يعمل</a>
+      <a href="#download" data-ar="التحميل" data-en="Download">التحميل</a>
+      <button id="lang" type="button" aria-label="Language">English</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="eyebrow" data-ar="سيرفر وسائط تستضيفه بنفسك" data-en="A self-hosted media server">سيرفر وسائط تستضيفه بنفسك</p>
+      <h1 data-ar="مكتبتك السينمائية، على جهازك" data-en="Your film library, on your own machine">مكتبتك السينمائية، على جهازك</h1>
+      <p class="lead" data-ar="رواق يرتب أفلامك ومسلسلاتك بالبوسترات والترجمات، ويجلب ما تطلبه تلقائياً عند صدوره، وتشاهده من الجوال أو التلفاز أو الكمبيوتر."
+         data-en="Ruwaq organises your films and series with posters and subtitles, fetches what you request as soon as it's released, and plays it on your phone, TV or computer.">رواق يرتب أفلامك ومسلسلاتك بالبوسترات والترجمات، ويجلب ما تطلبه تلقائياً عند صدوره، وتشاهده من الجوال أو التلفاز أو الكمبيوتر.</p>
+      <div class="actions">
+        <a class="btn primary" href="#download" data-ar="ابدأ الآن" data-en="Get started">ابدأ الآن</a>
+        <a class="btn ghost" id="release-link" href="https://github.com/DeloNest/Ruwaq-releases/releases/latest">
+          <span data-ar="آخر إصدار" data-en="Latest release">آخر إصدار</span> <bdi id="version"></bdi>
+        </a>
+      </div>
+    </section>
+
+    <section id="how" class="how">
+      <h2 data-ar="جزءان: مضيف وعميل" data-en="Two parts: a host and clients">جزءان: مضيف وعميل</h2>
+      <div class="split">
+        <article class="card">
+          <div class="icon">
+            <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="7" rx="2"/><rect x="3" y="13" width="18" height="7" rx="2"/><path d="M7 7.5h.01M7 16.5h.01"/></svg>
+          </div>
+          <h3 data-ar="المضيف (Host)" data-en="Host">المضيف (Host)</h3>
+          <p data-ar="جهاز واحد في البيت يشغّل السيرفر: يحفظ المكتبة، ويبحث عن الطلبات ويحمّلها، ويجهّز الترجمات. يشتغل على ويندوز أو لينكس أو Docker (مثل الأجهزة المنزلية NAS)."
+             data-en="One machine at home runs the server: it keeps the library, finds and downloads requests, and prepares subtitles. It runs on Windows, Linux or Docker (home NAS devices too).">جهاز واحد في البيت يشغّل السيرفر: يحفظ المكتبة، ويبحث عن الطلبات ويحمّلها، ويجهّز الترجمات. يشتغل على ويندوز أو لينكس أو Docker (مثل الأجهزة المنزلية NAS).</p>
+        </article>
+        <div class="arrow" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </div>
+        <article class="card">
+          <div class="icon">
+            <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="14" height="10" rx="2"/><path d="M6 18h6"/><rect x="18" y="8" width="4" height="10" rx="1"/></svg>
+          </div>
+          <h3 data-ar="العميل (Client)" data-en="Client">العميل (Client)</h3>
+          <p data-ar="الأجهزة اللي تشاهد منها: تطبيق ويندوز، والجوال، والتلفاز، أو أي متصفح. تتصل بالمضيف وتعرض مكتبتك، ولا تحتاج تثبّت عليها سيرفر."
+             data-en="The devices you watch on: the Windows app, your phone, your TV or any browser. They connect to the host and show your library; no server on them.">الأجهزة اللي تشاهد منها: تطبيق ويندوز، والجوال، والتلفاز، أو أي متصفح. تتصل بالمضيف وتعرض مكتبتك، ولا تحتاج تثبّت عليها سيرفر.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="download" class="download">
+      <h2 data-ar="اختر ما تحتاجه" data-en="Pick what you need">اختر ما تحتاجه</h2>
+      <div class="tabs" role="tablist">
+        <button role="tab" class="tab active" data-tab="host" data-ar="المضيف: السيرفر" data-en="Host: the server">المضيف: السيرفر</button>
+        <button role="tab" class="tab" data-tab="client" data-ar="العميل: للمشاهدة" data-en="Client: to watch">العميل: للمشاهدة</button>
+      </div>
+
+      <div class="panel" data-panel="host">
+        <div class="grid">
+          <a class="dl" data-asset="^Ruwaq-Server-[\d.]+-windows-x64-setup\.exe$">
+            <strong data-ar="ويندوز: سيرفر" data-en="Windows server">ويندوز: سيرفر</strong>
+            <span data-ar="يعمل في الخلفية مع تشغيل الكمبيوتر، وتفتحه من المتصفح." data-en="Runs in the background from startup; open it in a browser.">يعمل في الخلفية مع تشغيل الكمبيوتر، وتفتحه من المتصفح.</span>
+          </a>
+          <a class="dl" data-asset="^Ruwaq-Desktop-[\d.]+-windows-x64-setup\.exe$">
+            <strong data-ar="ويندوز: سيرفر بواجهة" data-en="Windows: server with a window">ويندوز: سيرفر بواجهة</strong>
+            <span data-ar="السيرفر والواجهة في برنامج واحد، لمن يشاهد على نفس الكمبيوتر." data-en="Server and interface in one app, to watch on the same computer.">السيرفر والواجهة في برنامج واحد، لمن يشاهد على نفس الكمبيوتر.</span>
+          </a>
+          <a class="dl" data-asset="^ruwaq-server-[\d.]+-linux-amd64\.deb$">
+            <strong data-ar="لينكس: deb" data-en="Linux: deb">لينكس: deb</strong>
+            <span data-ar="Debian وUbuntu، معالجات Intel/AMD." data-en="Debian and Ubuntu, Intel/AMD.">Debian وUbuntu، معالجات Intel/AMD.</span>
+          </a>
+          <a class="dl" data-asset="^ruwaq-server-[\d.]+-linux-x86_64\.rpm$">
+            <strong data-ar="لينكس: rpm" data-en="Linux: rpm">لينكس: rpm</strong>
+            <span data-ar="Fedora وأمثالها، معالجات Intel/AMD." data-en="Fedora and similar, Intel/AMD.">Fedora وأمثالها، معالجات Intel/AMD.</span>
+          </a>
+        </div>
+        <div class="code-cards">
+          <div class="code">
+            <div class="code-title" data-ar="أي لينكس بأمر واحد" data-en="Any Linux, one command">أي لينكس بأمر واحد</div>
+            <pre dir="ltr"><code>curl -fsSL https://github.com/DeloNest/Ruwaq-releases/releases/latest/download/install.sh | sudo sh</code></pre>
+          </div>
+          <div class="code">
+            <div class="code-title">Docker</div>
+            <pre dir="ltr"><code>docker run -d --name ruwaq --restart unless-stopped \
+  -p 3000:3000 --shm-size 512m \
+  -v ruwaq-data:/data -v /path/to/media:/media \
+  ghcr.io/delonest/ruwaq:latest</code></pre>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel" data-panel="client" hidden>
+        <div class="grid">
+          <a class="dl featured" data-asset="^Ruwaq-Client-[\d.]+-windows-x64-setup\.exe$" data-any-release>
+            <strong data-ar="ويندوز" data-en="Windows">ويندوز</strong>
+            <span data-ar="يشغّل كل الصيغ مباشرة (4K وHDR وDolby وDTS) بدون تحويل على السيرفر، فتكون المشاهدة أنعم من المتصفح."
+                  data-en="Plays every format directly (4K, HDR, Dolby, DTS) with no conversion on the server: smoother than the browser.">يشغّل كل الصيغ مباشرة (4K وHDR وDolby وDTS) بدون تحويل على السيرفر، فتكون المشاهدة أنعم من المتصفح.</span>
+          </a>
+          <a class="dl" data-asset="^Ruwaq-[\d.]+-android\.apk$" data-any-release>
+            <strong data-ar="أندرويد: جوال وتابلت" data-en="Android phone and tablet">أندرويد: جوال وتابلت</strong>
+            <span data-ar="المكتبة والاكتشاف والطلبات في جيبك." data-en="Your library, discovery and requests in your pocket.">المكتبة والاكتشاف والطلبات في جيبك.</span>
+          </a>
+          <a class="dl" data-asset="^Ruwaq-TV-[\d.]+-android\.apk$" data-any-release>
+            <strong data-ar="أندرويد TV" data-en="Android TV">أندرويد TV</strong>
+            <span data-ar="واجهة للتلفاز تتحكم فيها بالريموت." data-en="A TV interface driven by the remote.">واجهة للتلفاز تتحكم فيها بالريموت.</span>
+          </a>
+          <div class="dl static">
+            <strong data-ar="المتصفح" data-en="Browser">المتصفح</strong>
+            <span data-ar="بدون تثبيت: افتح عنوان المضيف من أي جهاز في البيت." data-en="Nothing to install: open the host's address from any device at home.">بدون تثبيت: افتح عنوان المضيف من أي جهاز في البيت.</span>
+          </div>
+        </div>
+      </div>
+      <p class="note" id="note"></p>
+    </section>
+  </main>
+
+  <footer>
+    <span data-ar="رواق مشروع مفتوح للاستضافة الذاتية." data-en="Ruwaq is a self-hosted project.">رواق مشروع مفتوح للاستضافة الذاتية.</span>
+    <a href="https://github.com/DeloNest/Ruwaq-releases/releases" data-ar="كل الإصدارات" data-en="All releases">كل الإصدارات</a>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
